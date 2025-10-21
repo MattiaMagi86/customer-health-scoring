@@ -2,7 +2,7 @@
 
 ## 🎯 Project Overview
 
-This project demonstrates a **next-generation customer health scoring system** designed for SaaS companies. It combines multiple data sources and advanced machine learning to predict churn risk and identify expansion opportunities - exactly what the Meltwater GTM Analytics team is looking for.
+This project demonstrates a **next-generation customer health scoring system** designed for SaaS companies. It combines multiple data sources and advanced machine learning to predict churn risk and identify expansion opportunities.
 
 ## 🚀 Key Features
 
